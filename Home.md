@@ -4,7 +4,7 @@ _An open-source YouTube player for the Android operating system!_
 ### Sites
 Website: http://skytube-app.com
 ### Guides
-[Installing APKs](Installing-an-APK) (Incomplete)
+[Installing an APK](Installing-an-APK) (Incomplete)
 ### Downloads
 [Github](https://github.com/ram-on/SkyTube/releases)
 
