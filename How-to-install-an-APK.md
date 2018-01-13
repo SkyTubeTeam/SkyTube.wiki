@@ -1,0 +1,1 @@
+If someone could put original information (Ex. No images/quotes from other guides because of copyright) here. That would be nice.
