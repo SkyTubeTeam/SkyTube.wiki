@@ -1,5 +1,6 @@
 # Welcome to the SkyTube wiki!
-_An open-source YouTube player for the Android operating system!_
+An open-source YouTube player for the Android operating system.
+
 ## Basic info
 ### Sites
 Website: http://skytube-app.com
