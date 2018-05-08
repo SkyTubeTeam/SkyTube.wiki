@@ -69,6 +69,6 @@ $ git clone https://github.com/YOUR-USERNAME/SkyTube.git
 $ cd SkyTube
 ```
 3. On your workstation, create a new branch: `git checkout -b my-branch-name`
-4. Update your code...
+4. Write the code changes and `git commit` them.
 5. [Rebase your branch](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request).
 6. `git push` to your fork and [submit a pull request](https://github.com/ram-on/SkyTube/compare).
