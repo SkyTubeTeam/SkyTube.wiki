@@ -61,3 +61,14 @@ public class Player {
 
 ```
 
+## Submit a Pull Request
+1. [Fork](https://github.com/ram-on/SkyTube/fork) the app.
+2. Clone the repository: 
+```bash
+$ git clone https://github.com/YOUR-USERNAME/SkyTube.git
+$ cd SkyTube
+```
+3. On your workstation, create a new branch: `git checkout -b my-branch-name`
+4. Update your code...
+5. [Rebase your branch](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request).
+6. `git push` to your fork and [submit a pull request](https://github.com/ram-on/SkyTube/compare).
