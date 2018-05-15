@@ -1,5 +1,5 @@
 # Translate
-You can help us translate this app into your native language by visiting [SkyTube's Weblate page](https://hosted.weblate.org/engage/skytube/?).  Just log in using your GitHub/GitLab/BitBucket/Google/Facebook account and start translating!
+You can help us translate this app into your native language by visiting [SkyTube's Weblate page](https://hosted.weblate.org/engage/skytube/).  Just log in using your GitHub/GitLab/BitBucket/Google/Facebook account and start translating!
 
 ## Translation status:
 <a href="https://hosted.weblate.org/engage/skytube/?utm_source=widget">
@@ -11,6 +11,7 @@ You can help us translate this app into your native language by visiting [SkyTub
 * Each class and method shall be properly documented.
 * Code shall be maintainable -- no code copy and pasting.
 * Use tabs to indent code.  Each tab shall be equivalent to 4 spaces.
+* Before you start developing, please [open an issue](https://github.com/ram-on/SkyTube/issues) and propose what you are willing to implement (unless a ticket has already been opened).
 
 ## Code Example:
 ```java
