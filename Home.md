@@ -1,5 +1,5 @@
 # Welcome to the SkyTube wiki!
-SkyTube is an open-source YouTube player for the Android operating system.  For screenshots and features, please refer to http://skytube-app.com.
+SkyTube is an open-source YouTube player for the Android operating system. 
 
 ## SkyTube Extra vs SkyTube
 Two flavors are available for download:  SkyTube Extra and SkyTube.  The code of both flavors is open-source and protected by the GPL.  However, SkyTube Extra also contain the default YouTube player which is basically a closed source library developed by Google.  In the near future, SkyTube Extra will also contain the Chromecast functionality - again such functionality is provided by a third party library which is also closed source.  Both functionalities are not found in SkyTube's vanilla build as that goes against F-Droid official policy.
